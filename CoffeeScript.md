@@ -1,1 +1,1 @@
-[How to `import {} from ''` in CoffeeScript: { Accounts, Something } = require 'meteor/accounts-base'](https://github.com/jashkenas/coffeescript/issues/3162#issuecomment-211484069)
+[`import {} from ''` -> { Accounts, Something } = require 'meteor/accounts-base'](https://github.com/jashkenas/coffeescript/issues/3162#issuecomment-211484069)
